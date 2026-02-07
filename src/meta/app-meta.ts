@@ -21,7 +21,7 @@ export async function GET_APP_META_DATA(): Promise<Metadata> {
         de: 'https://ward-khaddour.vercel.app/de',
       },
     },
-
+    other:{"google-site-verification":"tDynlxVOSEJsryngD6VOtjbyUHdo2F5L-Rj5arvfRsY"},
     icons: {
       icon: [
         {
